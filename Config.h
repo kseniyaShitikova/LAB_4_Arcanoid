@@ -1,32 +1,32 @@
 #ifndef CONFIG_H
 #define CONFIG_H
 
-// Экран
-const int SCREEN_WIDTH = 800;
-const int SCREEN_HEIGHT = 600;
+// ГќГЄГ°Г Г­
+constexpr int SCREEN_WIDTH = 800;
+constexpr int SCREEN_HEIGHT = 600;
 
-// Мяч
-const float BALL_RADIUS = 8.0f;
-const float BALL_START_SPEED = 2.0f;
+// ГЊГїГ·
+constexpr float BALL_RADIUS = 8.0f;
+constexpr float BALL_START_SPEED = 2.0f;
 
-// Каретка
-const float PADDLE_WIDTH = 100.0f;
-const float PADDLE_HEIGHT = 15.0f;
-const float PADDLE_SPEED = 2.0f;
+// ГЉГ Г°ГҐГІГЄГ 
+constexpr float PADDLE_WIDTH = 100.0f;
+constexpr float PADDLE_HEIGHT = 15.0f;
+constexpr float PADDLE_SPEED = 2.0f;
 
-// Блоки
-const int BLOCKS_ROWS = 5;
-const int BLOCKS_COLS = 10;
-const float BLOCK_WIDTH = 70.0f;
-const float BLOCK_HEIGHT = 20.0f;
-const float BLOCK_OFFSET_X = 50.0f;
-const float BLOCK_OFFSET_Y = 50.0f;
+// ГЃГ«Г®ГЄГЁ
+constexpr int BLOCKS_ROWS = 5;
+constexpr int BLOCKS_COLS = 10;
+constexpr float BLOCK_WIDTH = 70.0f;
+constexpr float BLOCK_HEIGHT = 20.0f;
+constexpr float BLOCK_OFFSET_X = 50.0f;
+constexpr float BLOCK_OFFSET_Y = 50.0f;
 
-// Бонусы
-const float BONUS_FALL_SPEED = 0.15f;
-const int RANDOM_DIRECTION_INTERVAL = 8; // 8 секунд
+// ГЃГ®Г­ГіГ±Г»
+constexpr float BONUS_FALL_SPEED = 0.15f;
+constexpr int RANDOM_DIRECTION_INTERVAL = 8; // 8 Г±ГҐГЄГіГ­Г¤
 
-// Игра
-const int START_LIVES = 3;
+// Г€ГЈГ°Г 
+constexpr int START_LIVES = 3;
 
 #endif
